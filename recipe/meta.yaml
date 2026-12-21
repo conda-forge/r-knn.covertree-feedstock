@@ -3,7 +3,7 @@
 
 package:
   name: r-knn.covertree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 46d99e34f8793ce32cb07ae862156f6f4842ca8b9aa724488a4d627f723b19cd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
